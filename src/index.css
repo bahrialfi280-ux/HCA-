@@ -1,0 +1,100 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --canvas: #faf7f2;
+  --surface: #ffffff;
+  --surface-subtle: #f4efe6;
+  --ink: #2c0b09;
+  --ink-muted: #6e4e44;
+  --line: #e5d8c5;
+  --line-strong: #d4bf9f;
+  --crimson: #a8121a;
+  --crimson-hover: #890d14;
+  --crimson-ink: #ffffff;
+  --gold: #f5be2c;
+  --gold-soft: #fdf2cf;
+  --gold-ink: #4a2d00;
+  color-scheme: light;
+}
+
+.dark {
+  --canvas: #140909;
+  --surface: #1f0f0f;
+  --surface-subtle: #2a1514;
+  --ink: #fdf3e3;
+  --ink-muted: #c8a898;
+  --line: #3e201d;
+  --line-strong: #572e29;
+  --crimson: #f5be2c;
+  --crimson-hover: #ffcf4d;
+  --crimson-ink: #2b0705;
+  --gold: #f5be2c;
+  --gold-soft: #3a2310;
+  --gold-ink: #ffdf80;
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.login-backdrop {
+  background: radial-gradient(circle at 25% 18%, #cb1c24 0%, #8e0a12 58%, #4d0408 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Official HIMMAPIS letter recap paper preview */
+.kop-paper {
+  background: #ffffff;
+  color: #000000;
+  font-family: "Times New Roman", Times, Georgia, serif;
+}
+
+.kop-paper th {
+  background: #ff0000;
+  color: #000000;
+  border: 1px solid #000000;
+  padding: 7px 8px;
+  text-align: center;
+  vertical-align: middle;
+  font-weight: 700;
+}
+
+.kop-paper td {
+  border: 1px solid #000000;
+  padding: 6px 8px;
+  text-align: center;
+  vertical-align: middle;
+  word-break: break-word;
+}

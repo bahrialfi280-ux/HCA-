@@ -1,0 +1,6 @@
+{
+  "name": "HIMMAPIS Arsip",
+  "description": "Aplikasi administrasi himpunan mahasiswa HIMMAPIS (HCA): Arsip Departemen, All Template, Pengajuan Revisi, dan Rekap Surat Masuk dengan ekspor Word & Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
